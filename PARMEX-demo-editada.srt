@@ -1,0 +1,91 @@
+1
+00:00:00,150 --> 00:00:04,854
+Con PARMEX, una persona puede contar lo que ocurrió y dar seguimiento a
+
+2
+00:00:04,854 --> 00:00:09,558
+su denuncia. Veamos cómo funciona, con un caso ficticio.
+
+3
+00:00:10,275 --> 00:00:15,867
+El formulario empieza con una pregunta sencilla: ¿qué situación deseas reportar?
+
+4
+00:00:16,608 --> 00:00:20,772
+En este ejemplo, elegimos una posible solicitud de pago indebido. La autoridad será
+
+5
+00:00:20,772 --> 00:00:24,936
+quien valore los hechos.
+
+6
+00:00:25,650 --> 00:00:32,298
+Después indicamos el ámbito de gobierno. Aquí seleccionamos un municipio ficticio.
+
+7
+00:00:33,025 --> 00:00:37,297
+También podemos responder: no estoy seguro. El formulario ayuda a describir el caso
+
+8
+00:00:37,297 --> 00:00:41,569
+con la información que tenemos.
+
+9
+00:00:42,275 --> 00:00:46,703
+Ahora agregamos el relato y un archivo de evidencia. Para esta demostración, usamos
+
+10
+00:00:46,703 --> 00:00:51,131
+el ejemplo incluido en la aplicación.
+
+11
+00:00:51,858 --> 00:00:57,618
+Revisamos el aviso, confirmamos que usamos datos ficticios y enviamos la denuncia.
+
+12
+00:00:58,358 --> 00:01:03,902
+El navegador cifra el contenido antes de entregarlo. Al recibir la confirmación, la
+
+13
+00:01:03,902 --> 00:01:09,446
+persona obtiene un folio y un código. Debe conservar ambos.
+
+14
+00:01:10,150 --> 00:01:13,186
+En la otra vista, la autoridad recibe el expediente y puede abrirlo para
+
+15
+00:01:13,186 --> 00:01:16,222
+revisar el relato.
+
+16
+00:01:16,942 --> 00:01:21,886
+Desde aquí también puede recuperar el archivo de evidencia para su revisión.
+
+17
+00:01:22,608 --> 00:01:27,120
+La autoridad cambia el estado del caso a: en revisión.
+
+18
+00:01:27,858 --> 00:01:32,394
+Para consultar, la persona escribe el folio y su código de seguimiento. Esta
+
+19
+00:01:32,394 --> 00:01:36,930
+demo permite hacerlo sin pedir nombre ni correo.
+
+20
+00:01:37,650 --> 00:01:41,982
+La consulta refleja el estado que actualizó la autoridad. Así, la persona conoce
+
+21
+00:01:41,982 --> 00:01:46,314
+el avance general de su denuncia.
+
+22
+00:01:47,025 --> 00:01:53,229
+PARMEX propone una captura accesible, contenido cifrado y seguimiento. El siguiente paso es
+
+23
+00:01:53,229 --> 00:01:59,433
+probar su integración al Sistema cinco, con los controles institucionales correspondientes.

@@ -1,0 +1,8 @@
+PARMEX — Presentación y video
+
+Abre index.html en Chrome o Edge. Funciona sin internet.
+El HTML contiene el diseño CSS, las interacciones JavaScript, las imágenes y una copia integrada del video.
+
+Los archivos MP4 y SRT permiten reproducir el video y sus subtítulos por separado.
+La narración es sintética en español de México.
+Usa las flechas o los botones para navegar y «Notas» para ver el guion de apoyo.
